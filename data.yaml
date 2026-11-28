@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['missing_pad', 'mouse_bite', 'open_circuit', 'short', 'spur', 'spurious_copper']
+
+# roboflow:
+#   workspace: new-workspace-swlnw
+#   project: pcb-defect-jcktm
+#   version: 7
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/new-workspace-swlnw/pcb-defect-jcktm/dataset/7
