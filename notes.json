@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "missing_pad"
+    },
+    {
+      "id": 1,
+      "name": "mouse_bite"
+    },
+    {
+      "id": 2,
+      "name": "open_circuit"
+    },
+    {
+      "id": 3,
+      "name": "short"
+    },
+    {
+      "id": 4,
+      "name": "spur"
+    },
+    {
+      "id": 5,
+      "name": "spurious_copper"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
